@@ -65,3 +65,20 @@ The dashboard contains five pages:
 This project demonstrates how SQL and Power BI can be used together to analyze HR data, identify employee attrition patterns, and communicate business insights through data visualization.
 
 **Note:** The findings represent associations in the available dataset and do not establish causal relationships.
+
+## 📊 POWER BI DASHBOARD PREVIEW
+
+### PAGE 1 – HR OVERVIEW
+![HR Overview](Screenshots/Screenshot%202026-12-25%20131205.png)
+
+### PAGE 2 – EMPLOYEE INSIGHTS
+![Employee Insights](Screenshots/Screenshot%202026-12-25%20131244.png)
+
+### PAGE 3 – SALARY & EXPERIENCE
+![Salary and Experience](Screenshots/Screenshot%202026-12-25%20131310.png)
+
+### PAGE 4 – COMPARISON ANALYSIS
+![Comparison Analysis](Screenshots/Screenshot%202026-12-25%20131333.png)
+
+### PAGE 5 – ATTRITION ANALYSIS
+![Attrition Analysis](Screenshots/Screenshot%202026-12-25%20131402.png)
